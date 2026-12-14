@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "channel=1": {
+      "model": "starfleet_tech:block/transporter_pad_1"
+    },
+    "channel=2": {
+      "model": "starfleet_tech:block/transporter_pad_2"
+    },
+    "channel=3": {
+      "model": "starfleet_tech:block/transporter_pad_3"
+    },
+    "channel=4": {
+      "model": "starfleet_tech:block/transporter_pad_4"
+    },
+    "channel=5": {
+      "model": "starfleet_tech:block/transporter_pad_5"
+    },
+    "channel=6": {
+      "model": "starfleet_tech:block/transporter_pad_6"
+    },
+    "channel=7": {
+      "model": "starfleet_tech:block/transporter_pad_7"
+    },
+    "channel=8": {
+      "model": "starfleet_tech:block/transporter_pad_8"
+    }
+  }
+}

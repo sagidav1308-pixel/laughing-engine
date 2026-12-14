@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "starfleet_tech:helm_console",
+    "starfleet_tech:impulse_engine",
+    "starfleet_tech:warp_core",
+    "starfleet_tech:warp_console",
+    "starfleet_tech:replicator",
+    "starfleet_tech:fabricator",
+    "starfleet_tech:power_conduit",
+    "starfleet_tech:fusion_reactor",
+    "starfleet_tech:sensor_array",
+    "starfleet_tech:transporter_pad",
+    "starfleet_tech:dilithium_ore",
+    "starfleet_tech:habitat_module"
+  ]
+}

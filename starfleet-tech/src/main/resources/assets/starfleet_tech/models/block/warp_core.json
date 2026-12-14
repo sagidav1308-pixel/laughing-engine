@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "starfleet_tech:block/warp_core_end",
+    "side": "starfleet_tech:block/warp_core_side"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "starfleet_tech:block/sensor_array"
+    },
+    "facing=east": {
+      "model": "starfleet_tech:block/sensor_array",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "starfleet_tech:block/sensor_array",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "starfleet_tech:block/sensor_array",
+      "y": 270
+    }
+  }
+}

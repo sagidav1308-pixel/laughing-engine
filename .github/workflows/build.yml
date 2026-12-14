@@ -1,0 +1,47 @@
+name: Build mod
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find the project folder
+        id: find
+        run: |
+          FILE=$(find . -name settings.gradle -not -path './.git/*' | awk '{ print length($0), $0 }' | sort -n | head -n 1 | cut -d' ' -f2-)
+          if [ -z "$FILE" ]; then echo "No settings.gradle found in the repo"; exit 1; fi
+          DIR=$(dirname "$FILE")
+          echo "Building in: $DIR"
+          ls -la "$DIR"
+          echo "dir=$DIR" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.8
+          build-root-directory: ${{ steps.find.outputs.dir }}
+
+      - name: Build (retries if the download site rate-limits us)
+        working-directory: ${{ steps.find.outputs.dir }}
+        run: |
+          for i in 1 2 3 4 5 6; do
+            echo "Attempt $i"
+            if gradle build; then exit 0; fi
+            echo "Failed, waiting before retry..."
+            sleep $((i * 45))
+          done
+          exit 1
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: starfleet-tech-jar
+          path: ${{ steps.find.outputs.dir }}/build/libs/*.jar

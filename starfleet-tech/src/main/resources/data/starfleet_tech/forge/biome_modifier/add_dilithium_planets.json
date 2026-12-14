@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#starfleet_tech:planets",
+  "features": "starfleet_tech:ore_dilithium",
+  "step": "underground_ores"
+}

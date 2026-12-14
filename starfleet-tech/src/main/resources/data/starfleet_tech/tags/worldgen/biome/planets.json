@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "starfleet_tech:vulcan",
+    "starfleet_tech:risa",
+    "starfleet_tech:bajor",
+    "starfleet_tech:andoria",
+    "starfleet_tech:cardassia",
+    "starfleet_tech:betazed",
+    "starfleet_tech:ferenginar",
+    "starfleet_tech:qonos"
+  ]
+}

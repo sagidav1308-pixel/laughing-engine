@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "starfleet_tech:block/impulse_engine_end",
+    "side": "starfleet_tech:block/impulse_engine_side"
+  }
+}

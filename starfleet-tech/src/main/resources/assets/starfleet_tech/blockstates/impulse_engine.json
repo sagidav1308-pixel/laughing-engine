@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starfleet_tech:block/impulse_engine"
+    }
+  }
+}
